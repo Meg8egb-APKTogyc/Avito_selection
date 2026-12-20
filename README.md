@@ -5,6 +5,10 @@
 - Модули: [`src/`](src/)
 - Зависимости: [`requirements.txt`](requirements.txt)
 
+## Запуск
+
+Запускал в Google Colab с T4
+
 ## Результат
 
 | Решение                                   | Val macro-F1 | Public test macro-F1 |
